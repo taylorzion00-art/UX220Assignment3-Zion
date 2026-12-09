@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility check | Zion Taylor</title>
+  <meta name="claude:search" content="A results page for an automated accessibility check of a student portfolio, showing totals for violations, passed rules and items reviewed by hand, a table of each check by colour mode and screen size, what was fixed and screenshots of the results.">
+  <meta name="description" content="Results of the axe accessibility check on Zion Taylor's portfolio, in light and dark mode at desktop and phone widths.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="bg-paper text-ink dark:bg-night dark:text-snow font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-cyan focus:px-5 focus:py-3 focus:font-semibold focus:text-cyan-ink">Skip to content</a>
+
+  <!-- Header: logo, pill nav in the centre, GitHub on the right (Lab 7 vision) -->
+  <header class="relative z-50 md:sticky md:top-0 bg-paper/95 dark:bg-night/95 border-b border-rule/60 dark:border-edge/60">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 md:flex-nowrap">
+      <a href="index.html#top" class="flex min-h-11 items-center gap-2 rounded-lg font-extrabold tracking-tight">
+        <svg class="size-9 text-cyan-deep dark:text-cyan" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="currentColor"/><path d="M8 12h12v3.2L12.6 25.2H20v3.2H8v-3.2l7.4-10H8z" class="fill-white dark:fill-night"/><path d="M21.5 12H33v3.2h-4.1v13.2h-3.3V15.2h-4.1z" class="fill-white dark:fill-night"/></svg>
+        <span class="text-base">Zion Taylor</span>
+      </a>
+
+      <nav aria-label="Main" class="order-3 w-full md:order-none md:w-auto">
+        <ul class="grid grid-cols-3 gap-1 rounded-2xl border border-rule bg-card p-1 text-center text-[13px] font-semibold uppercase tracking-wide md:flex md:rounded-full dark:border-edge dark:bg-panel">
+          <li><a href="index.html#top" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Home</a></li>
+          <li><a href="index.html#about" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">About</a></li>
+          <li><a href="index.html#experience" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Experience</a></li>
+          <li><a href="index.html#goals" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Goals</a></li>
+          <li><a href="index.html#coursework" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Coursework</a></li>
+          <li><a href="index.html#contact" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://github.com/taylorzion00-art" class="inline-flex min-h-11 items-center gap-2 rounded-full bg-cyan px-5 text-[13px] font-bold uppercase tracking-wide text-cyan-ink hover:bg-cyan/85">
+        GitHub
+        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:py-24">
+    <div class="flex flex-wrap items-center gap-4">
+      <span class="rounded-full bg-ink/5 px-3 py-1 text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:bg-white/10 dark:text-cyan">Accessibility</span>
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">axe check results</h1>
+    </div>
+    <p class="mt-4 text-slate dark:text-fog">I checked the home page with axe-core 4.14.1, the engine behind the axe DevTools browser extension. Every "Learn more" panel was opened first so the hidden text got checked too.</p>
+
+    <section aria-labelledby="sum" class="mt-10 grid gap-4 sm:grid-cols-3">
+      <h2 id="sum" class="sr-only">Summary</h2>
+      <div class="rounded-3xl border border-rule bg-card p-6 dark:border-edge dark:bg-panel"><p class="text-5xl font-extrabold">0</p><p class="mt-2 font-semibold">Violations</p><p class="mt-1 text-sm text-slate dark:text-fog">In all four checks</p></div>
+      <div class="rounded-3xl border border-rule bg-card p-6 dark:border-edge dark:bg-panel"><p class="text-5xl font-extrabold">39</p><p class="mt-2 font-semibold">Rules passed</p><p class="mt-1 text-sm text-slate dark:text-fog">In each check</p></div>
+      <div class="rounded-3xl border border-rule bg-card p-6 dark:border-edge dark:bg-panel"><p class="text-5xl font-extrabold">2</p><p class="mt-2 font-semibold">Needed a manual look</p><p class="mt-1 text-sm text-slate dark:text-fog">Both checked by hand, below</p></div>
+    </section>
+
+    <section aria-labelledby="runs" class="mt-4 rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+      <h2 id="runs" class="text-xl font-bold">Each check</h2>
+      <div class="mt-4">
+        <table class="w-full text-left text-sm">
+          <thead><tr class="text-slate dark:text-fog"><th scope="col" class="pb-2 pr-3 font-semibold">Check</th><th scope="col" class="pb-2 pr-3 text-right font-semibold">Violations</th><th scope="col" class="pb-2 pr-3 text-right font-semibold">Passed</th><th scope="col" class="pb-2 text-right font-semibold">Review</th></tr></thead>
+          <tbody>
+            <tr class="border-t border-rule dark:border-edge"><th scope="row" class="py-3 pr-3 font-normal">Light mode, desktop (1440px)</th><td class="py-3 pr-3 text-right font-bold">0</td><td class="py-3 pr-3 text-right">39</td><td class="py-3 text-right">2</td></tr>
+            <tr class="border-t border-rule dark:border-edge"><th scope="row" class="py-3 pr-3 font-normal">Light mode, phone (390px)</th><td class="py-3 pr-3 text-right font-bold">0</td><td class="py-3 pr-3 text-right">39</td><td class="py-3 text-right">2</td></tr>
+            <tr class="border-t border-rule dark:border-edge"><th scope="row" class="py-3 pr-3 font-normal">Dark mode, desktop (1440px)</th><td class="py-3 pr-3 text-right font-bold">0</td><td class="py-3 pr-3 text-right">39</td><td class="py-3 text-right">2</td></tr>
+            <tr class="border-t border-rule dark:border-edge"><th scope="row" class="py-3 pr-3 font-normal">Dark mode, phone (390px)</th><td class="py-3 pr-3 text-right font-bold">0</td><td class="py-3 pr-3 text-right">39</td><td class="py-3 text-right">2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="fixed" class="mt-4 rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+      <h2 id="fixed" class="text-xl font-bold">What I fixed</h2>
+      <p class="mt-3 text-slate dark:text-fog">The first check found one problem: in light mode, the small section labels (About, Goals, Contact) had a contrast ratio just under the 4.5:1 minimum. I darkened the accent text colour in the Tailwind theme from #00739C to #006A90, and every check after that passed.</p>
+    </section>
+
+    <section aria-labelledby="review" class="mt-4 rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+      <h2 id="review" class="text-xl font-bold">What I checked by hand</h2>
+      <ul class="mt-3 space-y-3 text-slate dark:text-fog">
+        <li><span class="font-semibold text-ink dark:text-snow">Text on the arch pattern.</span> axe can't measure contrast on top of a background pattern or gradient, so it asks for a manual check. The pattern is only 3 to 4% opacity, and the text on it stays above 4.5:1 in both modes.</li>
+        <li><span class="font-semibold text-ink dark:text-snow">Captions on the island video.</span> The video has no sound, so there's nothing to caption. It has a text description and a pause button, and it starts paused for anyone who turns off motion.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="shots" class="mt-4 rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+      <h2 id="shots" class="text-xl font-bold">Screenshots</h2>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        <figure><img src="assets/img/axe/axe-light.png" width="1440" height="900" alt="The portfolio in light mode with an axe results panel showing 0 violations" loading="lazy" class="w-full rounded-2xl border border-rule dark:border-edge"><figcaption class="mt-2 text-sm text-slate dark:text-fog">Light mode</figcaption></figure>
+        <figure><img src="assets/img/axe/axe-dark.png" width="1440" height="900" alt="The portfolio in dark mode with an axe results panel showing 0 violations" loading="lazy" class="w-full rounded-2xl border border-rule dark:border-edge"><figcaption class="mt-2 text-sm text-slate dark:text-fog">Dark mode</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-rule dark:border-edge">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-4 py-8 text-sm text-slate sm:px-6 dark:text-fog">
+      <p>© 2026 Zion Taylor. UX220 Assignment 3, built with Tailwind CSS.</p>
+      <p class="flex flex-wrap gap-x-6"><a class="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-ink dark:hover:text-snow" href="accessibility.html" aria-current="page">Accessibility check</a><a class="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-ink dark:hover:text-snow" href="index.html#top">Back to the portfolio</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

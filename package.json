@@ -1,0 +1,13 @@
+{
+  "name": "ux220-assignment3-zion",
+  "private": true,
+  "description": "Zion Taylor's portfolio for UX220 Assignment 3, built with Tailwind CSS",
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o assets/site.css --minify",
+    "watch": "tailwindcss -i src/input.css -o assets/site.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

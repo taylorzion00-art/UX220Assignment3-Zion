@@ -1,0 +1,67 @@
+/*
+  Zion Taylor portfolio: Tailwind CSS v4 theme (UX220 Assignment 3)
+
+  Light and dark mode follow the visitor's browser setting
+  (prefers-color-scheme), which is Tailwind's default for the `dark:` variant.
+  Build:  npx @tailwindcss/cli -i src/input.css -o assets/site.css --minify
+*/
+@import "tailwindcss";
+
+@theme {
+  /* One family, Sora, carries headings and body text */
+  --font-sans: "Sora", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Dark mode surfaces (the Lab 7 vision) */
+  --color-night: #0B0E11;   /* page background */
+  --color-panel: #1C1C1F;   /* cards */
+  --color-edge: #2C2F35;    /* card and nav borders */
+  --color-fog: #A7AFB8;     /* secondary text */
+  --color-snow: #F3F6F8;    /* main text */
+
+  /* Light mode surfaces */
+  --color-paper: #F3F5F7;   /* page background */
+  --color-card: #FFFFFF;    /* cards */
+  --color-rule: #D9DEE3;    /* card and nav borders */
+  --color-slate: #4B5561;   /* secondary text */
+  --color-ink: #0E1318;     /* main text */
+
+  /* The one accent, cyan, from the vision */
+  --color-cyan: #19C3F5;        /* fills and accent text on dark */
+  --color-cyan-deep: #006A90;   /* accent text on light (6:1 on white, 4.9:1 on the label pills) */
+  --color-cyan-ink: #032430;    /* text sitting on a cyan fill */
+
+  --animate-marquee: marquee 45s linear infinite;
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  /* Focus ring: deep cyan on light backgrounds, bright cyan on dark, both above 3:1 */
+  :focus-visible { outline: 2px solid var(--color-cyan-deep); outline-offset: 3px; border-radius: 6px; }
+  @media (prefers-color-scheme: dark) { :focus-visible { outline-color: var(--color-cyan); } }
+  section[id] { scroll-margin-top: 1rem; }
+  @media (min-width: 48rem) { section[id] { scroll-margin-top: 5.5rem; } }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+
+@layer components {
+  /* Faint arch pattern behind the hero and coursework, as in the vision */
+  .arches {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='132'%3E%3Cpath d='M8 132V48a40 40 0 0 1 80 0v84z' fill='%230E1318' fill-opacity='.03'/%3E%3C/svg%3E");
+    -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent);
+            mask-image: linear-gradient(to bottom, #000 30%, transparent);
+  }
+  @media (prefers-color-scheme: dark) {
+    .arches {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='132'%3E%3Cpath d='M8 132V48a40 40 0 0 1 80 0v84z' fill='%23FFFFFF' fill-opacity='.035'/%3E%3C/svg%3E");
+    }
+  }
+  /* Skills strip pauses when someone hovers or tabs into it */
+  .marquee:hover .marquee-track,
+  .marquee:focus-within .marquee-track { animation-play-state: paused; }
+}

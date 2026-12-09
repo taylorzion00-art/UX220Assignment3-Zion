@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zion Taylor | Portfolio</title>
+  <meta name="claude:search" content="A one-page student portfolio with a dark, centred hero, a pill-shaped nav, a scrolling skills strip and rounded cards in cyan and near-black, switching to light mode with the browser. Visitors read about the student, his graded past experiences, his five-year goals and screenshots of his web course projects, then contact him.">
+  <meta name="description" content="Zion Taylor is a student at Wilfrid Laurier University in Brantford. See his UX220 coursework, the experiences that shaped him and his goals for the next five years.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="bg-paper text-ink dark:bg-night dark:text-snow font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-cyan focus:px-5 focus:py-3 focus:font-semibold focus:text-cyan-ink">Skip to content</a>
+
+  <!-- Header: logo, pill nav in the centre, GitHub on the right (Lab 7 vision) -->
+  <header class="relative z-50 md:sticky md:top-0 bg-paper/95 dark:bg-night/95 border-b border-rule/60 dark:border-edge/60">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 md:flex-nowrap">
+      <a href="#top" class="flex min-h-11 items-center gap-2 rounded-lg font-extrabold tracking-tight">
+        <svg class="size-9 text-cyan-deep dark:text-cyan" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="currentColor"/><path d="M8 12h12v3.2L12.6 25.2H20v3.2H8v-3.2l7.4-10H8z" class="fill-white dark:fill-night"/><path d="M21.5 12H33v3.2h-4.1v13.2h-3.3V15.2h-4.1z" class="fill-white dark:fill-night"/></svg>
+        <span class="text-base">Zion Taylor</span>
+      </a>
+
+      <nav aria-label="Main" class="order-3 w-full md:order-none md:w-auto">
+        <ul class="grid grid-cols-3 gap-1 rounded-2xl border border-rule bg-card p-1 text-center text-[13px] font-semibold uppercase tracking-wide md:flex md:rounded-full dark:border-edge dark:bg-panel">
+          <li><a href="#top" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink" aria-current="true">Home</a></li>
+          <li><a href="#about" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">About</a></li>
+          <li><a href="#experience" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Experience</a></li>
+          <li><a href="#goals" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Goals</a></li>
+          <li><a href="#coursework" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Coursework</a></li>
+          <li><a href="#contact" class="flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 hover:text-cyan-deep dark:hover:text-cyan aria-[current=true]:bg-cyan aria-[current=true]:text-cyan-ink">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://github.com/taylorzion00-art" class="inline-flex min-h-11 items-center gap-2 rounded-full bg-cyan px-5 text-[13px] font-bold uppercase tracking-wide text-cyan-ink hover:bg-cyan/85">
+        GitHub
+        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="relative overflow-hidden">
+      <div class="arches pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-96 bg-[radial-gradient(60%_100%_at_50%_0%,rgb(25_195_245/0.10),transparent)] dark:bg-[radial-gradient(60%_100%_at_50%_0%,rgb(25_195_245/0.16),transparent)]" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-5xl px-4 pb-20 pt-16 text-center sm:px-6 sm:pt-24 lg:pb-28">
+        <h1 class="font-extrabold tracking-tight">
+          <span class="block text-5xl uppercase text-cyan-deep sm:text-6xl lg:text-7xl dark:text-cyan">Zion Taylor</span>
+          <span class="mt-3 block text-balance text-4xl leading-[1.02] sm:text-6xl lg:text-7xl">Where I've Been, Where I'm <span class="inline-block bg-cyan px-2 text-cyan-ink">Going</span>.</span>
+        </h1>
+        <p class="mx-auto mt-6 max-w-xl text-pretty text-base text-slate sm:text-lg dark:text-fog">I'm a student at Wilfrid Laurier University in Brantford. This is what I've built in UX220, the experiences that shaped me, and the goals I'm working toward.</p>
+        <a href="#coursework" class="mt-8 inline-flex min-h-12 items-center gap-6 rounded-full bg-cyan pl-6 pr-2 text-sm font-bold uppercase tracking-wide text-cyan-ink hover:bg-cyan/85">
+          See my coursework
+          <span class="grid size-9 place-items-center rounded-full bg-cyan-ink text-cyan"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
+        </a>
+      </div>
+
+      <!-- Skills strip: scrolls slowly, pauses on hover or focus, sits still for reduced motion -->
+      <div class="marquee relative border-y border-rule bg-card py-7 dark:border-edge dark:bg-panel">
+        <h2 class="sr-only">Skills</h2>
+        <div class="overflow-hidden">
+          <div class="marquee-track flex w-max animate-marquee gap-x-14 gap-y-6 px-7 motion-reduce:w-auto motion-reduce:animate-none motion-reduce:justify-center">
+            <ul class="flex gap-14 motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-6">
+              <li class="flex w-60 items-center gap-4"><svg class="size-9 shrink-0 text-cyan-deep dark:text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><span><span class="block text-sm font-extrabold uppercase">HTML and CSS</span><span class="block text-sm text-slate dark:text-fog">Semantic pages that validate</span></span></li>
+              <li class="flex w-60 items-center gap-4"><svg class="size-9 shrink-0 text-cyan-deep dark:text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4c-2 0-3 1-3 3v2c0 1-1 2-2 2 1 0 2 1 2 2v2c0 2 1 3 3 3M16 4c2 0 3 1 3 3v2c0 1 1 2 2 2-1 0-2 1-2 2v2c0 2-1 3-3 3"/></svg><span><span class="block text-sm font-extrabold uppercase">JavaScript</span><span class="block text-sm text-slate dark:text-fog">Custom elements and live content</span></span></li>
+              <li class="flex w-60 items-center gap-4"><svg class="size-9 shrink-0 text-cyan-deep dark:text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 15V9l3 3 3-3v6M17 9v6m-2-2l2 2 2-2"/></svg><span><span class="block text-sm font-extrabold uppercase">Markdown</span><span class="block text-sm text-slate dark:text-fog">Writing that loads into pages</span></span></li>
+              <li class="flex w-60 items-center gap-4"><svg class="size-9 shrink-0 text-cyan-deep dark:text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.5-.8 1.5-1.6 0-1.2-1-1.4-1-2.4s.8-1.5 1.8-1.5H17a4 4 0 0 0 4-4c0-4.7-4-8.5-9-8.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg><span><span class="block text-sm font-extrabold uppercase">Tailwind CSS</span><span class="block text-sm text-slate dark:text-fog">This site's light and dark theme</span></span></li>
+              <li class="flex w-60 items-center gap-4"><svg class="size-9 shrink-0 text-cyan-deep dark:text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 8v8M18 10c0 4-6 3-10 6"/></svg><span><span class="block text-sm font-extrabold uppercase">Git and GitHub</span><span class="block text-sm text-slate dark:text-fog">Version control and Pages</span></span></li>
+              <li class="flex w-60 items-center gap-4"><svg class="size-9 shrink-0 text-cyan-deep dark:text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8l7 1.5L19 8M12 9.5V14m0 0l-3 6m3-6l3 6"/></svg><span><span class="block text-sm font-extrabold uppercase">Accessibility</span><span class="block text-sm text-slate dark:text-fog">Pages checked with axe</span></span></li>
+              <li class="flex w-60 items-center gap-4"><svg class="size-9 shrink-0 text-cyan-deep dark:text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13.5h.01"/></svg><span><span class="block text-sm font-extrabold uppercase">Roblox Studio</span><span class="block text-sm text-slate dark:text-fog">Building my own game</span></span></li>
+              <li class="flex w-60 items-center gap-4"><svg class="size-9 shrink-0 text-cyan-deep dark:text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg><span><span class="block text-sm font-extrabold uppercase">Blender</span><span class="block text-sm text-slate dark:text-fog">3D models for the game</span></span></li>
+            </ul>
+            <!-- Second copy makes the loop seamless; hidden from screen readers -->
+            <ul class="marquee-copy flex gap-14 motion-reduce:hidden" aria-hidden="true"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+      <div class="flex flex-wrap items-center gap-4">
+        <span class="rounded-full bg-ink/5 px-3 py-1 text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:bg-white/10 dark:text-cyan">About</span>
+        <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Hi, I'm Zion</h2>
+      </div>
+      <div class="mt-10 grid items-start gap-8 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-12">
+        <img src="assets/img/zion.jpg" width="800" height="1000" alt="Zion Taylor standing against a white wall in a grey zip-up sweater" class="w-full max-w-sm rounded-3xl border border-rule object-cover dark:border-edge">
+        <div class="rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+          <div class="space-y-4 text-pretty text-slate dark:text-fog">
+            <p class="text-lg text-ink dark:text-snow">I've been into PC building since I was 14. Learning how all the parts work together got me curious about what I could create on a computer, and that's how I started making games and funny animations.</p>
+            <p>Now I'm studying at Wilfrid Laurier University in Brantford. In UX220 I've been building for the web: semantic HTML, CSS, JavaScript, Markdown and publishing with Git and GitHub Pages.</p>
+            <p>My goals are to stay on top of my assignments, graduate with a good GPA, and land an internship where I can get as much real experience as I can.</p>
+          </div>
+          <dl class="mt-8 grid gap-x-6 gap-y-5 border-t border-rule pt-6 sm:grid-cols-2 dark:border-edge">
+            <div><dt class="text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:text-cyan">Studying at</dt><dd class="mt-1 font-semibold">Wilfrid Laurier University, Brantford</dd></div>
+            <div><dt class="text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:text-cyan">Building</dt><dd class="mt-1 font-semibold">A Roblox game, in Roblox Studio and Blender</dd></div>
+            <div><dt class="text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:text-cyan">Looking for</dt><dd class="mt-1 font-semibold">An internship with real hands-on work</dd></div>
+            <div><dt class="text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:text-cyan">Outside of class</dt><dd class="mt-1 font-semibold">Soccer, basketball, PC games and cars</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience (Assignment 2: Looking Back) -->
+    <section id="experience" class="border-t border-rule bg-card/60 dark:border-edge dark:bg-white/[0.02]">
+      <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+        <div class="flex flex-wrap items-center gap-4">
+          <span class="rounded-full bg-ink/5 px-3 py-1 text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:bg-white/10 dark:text-cyan">Experience</span>
+          <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Looking back</h2>
+        </div>
+        <p class="mt-4 max-w-2xl text-slate dark:text-fog">Things I've put real time and effort into, and the letter grade I'd give each one, from my UX220 Assignment 2.</p>
+
+        <div class="mt-10 grid gap-4 md:grid-cols-2">
+          <!-- Roblox: the wide card, with the fly-around video -->
+          <article class="grid gap-6 rounded-3xl border border-rule bg-card p-6 sm:p-8 md:col-span-2 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] dark:border-edge dark:bg-panel">
+            <div class="flex flex-col">
+              <div class="flex items-start justify-between gap-4">
+                <span class="grid size-11 place-items-center rounded-xl bg-paper text-cyan-deep dark:bg-white/5 dark:text-cyan"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13.5h.01"/></svg></span>
+                <p class="flex items-center gap-2 text-sm text-slate dark:text-fog"><span class="grid size-10 place-items-center rounded-full border-2 border-cyan-deep text-lg font-extrabold text-ink dark:border-cyan dark:text-snow">B</span><span>Grade B<span class="block">Mostly enjoyable</span></span></p>
+              </div>
+              <h3 class="mt-5 text-xl font-bold">Building my own Roblox game</h3>
+              <p class="mt-1 text-sm font-semibold text-cyan-deep dark:text-cyan">Started this fall, still going</p>
+              <p class="mt-4 text-pretty text-slate dark:text-fog">I'm making a party island sandbox in Roblox Studio, with models I build in Blender. Most of the work has been learning to script and figuring out how all the pieces of a game fit together.</p>
+              <ul class="mt-4 space-y-2 text-sm text-slate dark:text-fog">
+                <li class="flex gap-3"><span class="mt-2 size-1.5 shrink-0 rounded-full bg-cyan-deep dark:bg-cyan" aria-hidden="true"></span>A beach house, a party area and two superyachts to explore</li>
+                <li class="flex gap-3"><span class="mt-2 size-1.5 shrink-0 rounded-full bg-cyan-deep dark:bg-cyan" aria-hidden="true"></span>Laser tag below deck and a glass-walled sword arena up top</li>
+                <li class="flex gap-3"><span class="mt-2 size-1.5 shrink-0 rounded-full bg-cyan-deep dark:bg-cyan" aria-hidden="true"></span>A jetpack that works on keyboard, phone and controller</li>
+              </ul>
+            </div>
+            <figure class="m-0">
+              <div class="vbox relative overflow-hidden rounded-2xl border border-rule dark:border-edge">
+                <video class="block aspect-video w-full bg-ink object-cover" src="assets/media/roblox-island.mp4" poster="assets/media/roblox-island.webp" width="960" height="540" muted loop playsinline preload="metadata" controls aria-label="Slow fly-around of the whole island at sunset, showing the beach house, party area, pool and both yachts"></video>
+                <button type="button" class="vbtn absolute bottom-3 right-3 min-h-11 rounded-full bg-ink/80 px-4 text-sm font-semibold text-white hover:bg-ink" hidden>Play</button>
+              </div>
+              <figcaption class="mt-3 text-sm text-slate dark:text-fog">A fly-around of the island, rendered from my Blender file.</figcaption>
+            </figure>
+          </article>
+
+          <!-- Bakery -->
+          <article class="flex flex-col rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+            <div class="flex items-start justify-between gap-4">
+              <span class="grid size-11 place-items-center rounded-xl bg-paper text-cyan-deep dark:bg-white/5 dark:text-cyan"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v10h16V10M3 10l2-6h14l2 6M9 20v-5h6v5"/></svg></span>
+              <p class="flex items-center gap-2 text-sm text-slate dark:text-fog"><span class="grid size-10 place-items-center rounded-full border-2 border-rule text-lg font-extrabold text-ink dark:border-edge dark:text-snow">C</span><span>Grade C<span class="block">It was ok</span></span></p>
+            </div>
+            <h3 class="mt-5 text-xl font-bold">My first job, at a bakery</h3>
+            <p class="mt-1 text-sm font-semibold text-cyan-deep dark:text-cyan">Age 16</p>
+            <p class="mt-4 text-pretty text-slate dark:text-fog">I was hired to help customers at the front, but most shifts I got sent to the back to do physical work instead.</p>
+            <details class="group mt-auto pt-6">
+              <summary class="inline-flex min-h-11 cursor-pointer list-none items-center gap-3 text-[13px] font-bold uppercase tracking-wide [&::-webkit-details-marker]:hidden">Learn more <span class="grid size-7 place-items-center rounded-full border border-rule transition group-open:rotate-180 group-open:border-cyan group-open:bg-cyan group-open:text-cyan-ink dark:border-edge"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+              <dl class="mt-4 space-y-4 text-sm">
+                <div><dt class="font-bold">What was good</dt><dd class="mt-1 text-slate dark:text-fog">Free food, for one. The people I worked with were around my age and pretty cool, so shifts didn't drag as much.</dd></div>
+                <div><dt class="font-bold">Favourite memory</dt><dd class="mt-1 text-slate dark:text-fog">The bakers would try out new recipes and get me to taste them before anything went out to customers. It was cool being the first person to try something new.</dd></div>
+                <div><dt class="font-bold">What I didn't enjoy</dt><dd class="mt-1 text-slate dark:text-fog">My supervisor. I wanted to be out front helping customers, but they kept putting me on physical labour instead.</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <!-- One-Armed Robber -->
+          <article class="flex flex-col rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+            <div class="flex items-start justify-between gap-4">
+              <span class="grid size-11 place-items-center rounded-xl bg-paper text-cyan-deep dark:bg-white/5 dark:text-cyan"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 15c3 0 5 2 5 4.5"/></svg></span>
+              <p class="flex items-center gap-2 text-sm text-slate dark:text-fog"><span class="grid size-10 place-items-center rounded-full border-2 border-cyan-deep text-lg font-extrabold text-ink dark:border-cyan dark:text-snow">B</span><span>Grade B<span class="block">Mostly enjoyable</span></span></p>
+            </div>
+            <h3 class="mt-5 text-xl font-bold">One-Armed Robber with my friends</h3>
+            <p class="mt-1 text-sm font-semibold text-cyan-deep dark:text-cyan">Earlier this year</p>
+            <p class="mt-4 text-pretty text-slate dark:text-fog">A co-op game where you work as a team to rob a bank and get away, except everyone only has one arm, so even opening a door turns into a whole thing.</p>
+            <details class="group mt-auto pt-6">
+              <summary class="inline-flex min-h-11 cursor-pointer list-none items-center gap-3 text-[13px] font-bold uppercase tracking-wide [&::-webkit-details-marker]:hidden">Learn more <span class="grid size-7 place-items-center rounded-full border border-rule transition group-open:rotate-180 group-open:border-cyan group-open:bg-cyan group-open:text-cyan-ink dark:border-edge"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+              <dl class="mt-4 space-y-4 text-sm">
+                <div><dt class="font-bold">What was good</dt><dd class="mt-1 text-slate dark:text-fog">With only one arm each, you can't do anything alone, so we had to work together. It usually went wrong, and that's what made it fun.</dd></div>
+                <div><dt class="font-bold">Favourite memory</dt><dd class="mt-1 text-slate dark:text-fog">One of my friends got us caught five times in a row, every time in the dumbest way possible. By the fifth time none of us could even be mad.</dd></div>
+                <div><dt class="font-bold">What I didn't enjoy</dt><dd class="mt-1 text-slate dark:text-fog">It took way too long. Every time we got caught we had to restart, and we never actually finished.</dd></div>
+              </dl>
+            </details>
+          </article>
+        </div>
+
+        <div class="mt-4 rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+          <h3 class="text-xl font-bold">What it adds up to</h3>
+          <p class="mt-3 max-w-3xl text-pretty text-slate dark:text-fog">The experiences I graded highest are the ones where I'm working with other people toward something, or building something of my own. The bakery was the opposite: I got stuck doing work I didn't sign up for, away from the customers I wanted to help. Looking back, I've been building toward my goals without really noticing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Goals (Assignment 1: five years from now) -->
+    <section id="goals" class="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+      <div class="flex flex-wrap items-center gap-4">
+        <span class="rounded-full bg-ink/5 px-3 py-1 text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:bg-white/10 dark:text-cyan">Goals</span>
+        <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Five years from now</h2>
+      </div>
+      <p class="mt-4 max-w-2xl text-slate dark:text-fog">Picture running into a classmate at the airport five years after graduation. This is what I want to be able to tell them, from my UX220 Assignment 1.</p>
+
+      <div class="mt-10 grid gap-4 sm:grid-cols-2">
+        <article class="overflow-hidden rounded-3xl border border-rule bg-card dark:border-edge dark:bg-panel">
+          <img src="assets/img/goals/europe.webp" width="320" height="320" alt="Colour-coded map of Europe" loading="lazy" class="aspect-[16/9] w-full object-cover">
+          <div class="p-6 sm:p-8"><h3 class="text-xl font-bold">Travelled Europe</h3><p class="mt-2 text-slate dark:text-fog">After graduation I travelled across Europe, with stops in places like Spain, Portugal and France.</p></div>
+        </article>
+        <article class="overflow-hidden rounded-3xl border border-rule bg-card dark:border-edge dark:bg-panel">
+          <img src="assets/img/goals/career.webp" width="320" height="320" alt="People working at desks in a bright open-plan office" loading="lazy" class="aspect-[16/9] w-full object-cover">
+          <div class="p-6 sm:p-8"><h3 class="text-xl font-bold">Reached my career goal</h3><p class="mt-2 text-slate dark:text-fog">I'm working in a senior role at a company in Toronto, doing the kind of work I studied for.</p></div>
+        </article>
+        <article class="overflow-hidden rounded-3xl border border-rule bg-card dark:border-edge dark:bg-panel">
+          <img src="assets/img/goals/house.webp" width="320" height="212" alt="Large stone house behind an iron gate" loading="lazy" class="aspect-[16/9] w-full object-cover">
+          <div class="p-6 sm:p-8"><h3 class="text-xl font-bold">Bought my own house</h3><p class="mt-2 text-slate dark:text-fog">I moved into a home I bought in Toronto, with plenty of space to myself.</p></div>
+        </article>
+        <article class="overflow-hidden rounded-3xl border border-rule bg-card dark:border-edge dark:bg-panel">
+          <img src="assets/img/goals/car.webp" width="320" height="213" alt="Orange Mercedes-AMG GT Black Series parked in a showroom" loading="lazy" class="aspect-[16/9] w-full object-cover">
+          <div class="p-6 sm:p-8"><h3 class="text-xl font-bold">Own my dream car</h3><p class="mt-2 text-slate dark:text-fog">A Mercedes-AMG GT Black Series. I've wanted an AMG GT since I was young, and saving and investing got me there.</p></div>
+        </article>
+      </div>
+
+      <div class="mt-4 rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+        <h3 class="text-xl font-bold">How my goals compare to the research</h3>
+        <div class="mt-3 max-w-3xl space-y-4 text-pretty text-slate dark:text-fog">
+          <p>My main goals are staying on top of my assignments and study time so I can keep a good GPA and graduate, and getting an internship with as much real experience as I can. Moeller (2012) describes mastery goals, which focus on learning and improving, and performance goals, which are tied to grades. My GPA goal is a performance goal, while my internship goal is closer to a mastery goal because I'd be building skills.</p>
+          <p>Both articles I read found that students who set goals tend to do better than students who don't, which supports the way I've planned my school year (Chang et al., 2018; Moeller, 2012). The goals in the research were more specific than mine, though. Moeller (2012) found that strong goals are measurable, time bound and come with an action plan, and Chang et al. (2018) had students write and review short-term goals every week. My takeaway is to break my broad goals into weekly tasks with deadlines so they're easier to follow through on.</p>
+        </div>
+        <h4 class="mt-6 text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:text-cyan">Works cited</h4>
+        <ul class="mt-3 space-y-3 text-sm text-slate dark:text-fog">
+          <li class="pl-6 -indent-6">Chang, C.-C., Liang, C., Chou, P.-N., &amp; Liao, Y.-M. (2018). Using e-portfolio for learning goal setting to facilitate self-regulated learning of high school students. <cite>Behaviour &amp; Information Technology</cite>. <a class="break-all text-cyan-deep underline underline-offset-2 dark:text-cyan" href="https://research.ebsco.com/plink/abc10a2f-01dc-3862-ac02-587a54b0b90d">research.ebsco.com/plink/abc10a2f-01dc-3862-ac02-587a54b0b90d</a></li>
+          <li class="pl-6 -indent-6">Goal setting and student achievement: A longitudinal study. (2012, July). <a class="break-all text-cyan-deep underline underline-offset-2 dark:text-cyan" href="https://www.jstor.org/stable/41684067">jstor.org/stable/41684067</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Coursework (the "Services I Offer" cards from the vision) -->
+    <section id="coursework" class="relative overflow-hidden border-t border-rule dark:border-edge">
+      <div class="arches pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+        <div class="flex flex-wrap items-center gap-4">
+          <span class="rounded-full bg-ink/5 px-3 py-1 text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:bg-white/10 dark:text-cyan">UX220</span>
+          <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">What I've built this term</h2>
+        </div>
+        <p class="mt-4 max-w-2xl text-slate dark:text-fog">Each one is live on GitHub Pages. Open the page to see it working, or the code to see how it's made.</p>
+
+        <div class="mt-10 grid gap-4 md:grid-cols-2">
+          <article class="flex flex-col rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+            <span class="grid size-11 place-items-center rounded-xl bg-paper text-cyan-deep dark:bg-white/5 dark:text-cyan"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold">Assignment 1: Five years from now</h3>
+            <p class="mt-3 text-pretty text-slate dark:text-fog">Four goals written in Markdown and loaded into a Bootstrap grid with jQuery, plus a short research comparison with citations.</p>
+            <img src="assets/img/coursework/assignment-1.webp" width="960" height="645" alt="Screenshot of Assignment 1 showing four goals with photos of a map of Europe, an office, a house and a sports car" loading="lazy" class="mt-6 w-full rounded-2xl border border-rule dark:border-edge">
+            <div class="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-6 text-[13px] font-bold uppercase tracking-wide">
+              <a class="group inline-flex min-h-11 items-center gap-3" href="https://taylorzion00-art.github.io/UX220-Assignment-1-Zion-/">Live page <span class="sr-only">for Assignment 1</span><span class="grid size-7 place-items-center rounded-full border border-rule group-hover:border-cyan group-hover:bg-cyan group-hover:text-cyan-ink dark:border-edge"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+              <a class="inline-flex min-h-11 items-center text-slate underline-offset-4 hover:underline dark:text-fog" href="https://github.com/taylorzion00-art/UX220-Assignment-1-Zion-">Code <span class="sr-only">for Assignment 1</span></a>
+            </div>
+          </article>
+
+          <article class="flex flex-col rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+            <span class="grid size-11 place-items-center rounded-xl bg-paper text-cyan-deep dark:bg-white/5 dark:text-cyan"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold">Assignment 2: Looking back</h3>
+            <p class="mt-3 text-pretty text-slate dark:text-fog">Graded experiences written in Markdown and loaded with JavaScript, branded with CSS variables, two Google Fonts and a themed nav and footer.</p>
+            <img src="assets/img/coursework/assignment-2.webp" width="960" height="645" alt="Screenshot of Assignment 2 with a navy navigation bar and the first experience card" loading="lazy" class="mt-6 w-full rounded-2xl border border-rule dark:border-edge">
+            <div class="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-6 text-[13px] font-bold uppercase tracking-wide">
+              <a class="group inline-flex min-h-11 items-center gap-3" href="https://taylorzion00-art.github.io/UX220Assignment2-Zion-/">Live page <span class="sr-only">for Assignment 2</span><span class="grid size-7 place-items-center rounded-full border border-rule group-hover:border-cyan group-hover:bg-cyan group-hover:text-cyan-ink dark:border-edge"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+              <a class="inline-flex min-h-11 items-center text-slate underline-offset-4 hover:underline dark:text-fog" href="https://github.com/taylorzion00-art/UX220Assignment2-Zion-">Code <span class="sr-only">for Assignment 2</span></a>
+            </div>
+          </article>
+
+          <article class="flex flex-col rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+            <span class="grid size-11 place-items-center rounded-xl bg-paper text-cyan-deep dark:bg-white/5 dark:text-cyan"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold">Lab 5: Custom elements</h3>
+            <p class="mt-3 text-pretty text-slate dark:text-fog">Two HTML elements I made in JavaScript: <code class="rounded bg-paper px-1.5 py-0.5 text-[0.9em] text-ink dark:bg-white/10 dark:text-snow">&lt;x-center&gt;</code> for layout and <code class="rounded bg-paper px-1.5 py-0.5 text-[0.9em] text-ink dark:bg-white/10 dark:text-snow">&lt;x-grade&gt;</code>, which turns an experience and a grade into a card.</p>
+            <img src="assets/img/coursework/lab-5.webp" width="960" height="645" alt="Screenshot of Lab 5 showing experience cards with letter grades in coloured circles" loading="lazy" class="mt-6 w-full rounded-2xl border border-rule dark:border-edge">
+            <div class="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-6 text-[13px] font-bold uppercase tracking-wide">
+              <a class="group inline-flex min-h-11 items-center gap-3" href="https://taylorzion00-art.github.io/Ux220Lab5-Zion-/">Live page <span class="sr-only">for Lab 5</span><span class="grid size-7 place-items-center rounded-full border border-rule group-hover:border-cyan group-hover:bg-cyan group-hover:text-cyan-ink dark:border-edge"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+              <a class="inline-flex min-h-11 items-center text-slate underline-offset-4 hover:underline dark:text-fog" href="https://github.com/taylorzion00-art/Ux220Lab5-Zion-">Code <span class="sr-only">for Lab 5</span></a>
+            </div>
+          </article>
+
+          <article class="flex flex-col rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+            <span class="grid size-11 place-items-center rounded-xl bg-paper text-cyan-deep dark:bg-white/5 dark:text-cyan"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold">Test 2: Forms, CSS and JavaScript</h3>
+            <p class="mt-3 text-pretty text-slate dark:text-fog">Five timed questions on CSS selectors, form structure and updating a page with JavaScript, each published as its own live page.</p>
+            <img src="assets/img/coursework/test-2.webp" width="960" height="645" alt="Screenshot of a Test 2 answer: a contact form with name, email, topic and message fields" loading="lazy" class="mt-6 w-full rounded-2xl border border-rule dark:border-edge">
+            <div class="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-6 text-[13px] font-bold uppercase tracking-wide">
+              <a class="group inline-flex min-h-11 items-center gap-3" href="https://taylorzion00-art.github.io/UX220Test2-Zion/">Live page <span class="sr-only">for Test 2</span><span class="grid size-7 place-items-center rounded-full border border-rule group-hover:border-cyan group-hover:bg-cyan group-hover:text-cyan-ink dark:border-edge"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+              <a class="inline-flex min-h-11 items-center text-slate underline-offset-4 hover:underline dark:text-fog" href="https://github.com/taylorzion00-art/UX220Test2-Zion">Code <span class="sr-only">for Test 2</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="border-t border-rule dark:border-edge">
+      <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+        <div class="flex flex-wrap items-center gap-4">
+          <span class="rounded-full bg-ink/5 px-3 py-1 text-[13px] font-bold uppercase tracking-wide text-cyan-deep dark:bg-white/10 dark:text-cyan">Contact</span>
+          <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Let's connect</h2>
+        </div>
+        <div class="mt-10 grid gap-4 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+          <div class="rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+            <p class="text-slate dark:text-fog">Email is the best way to reach me. I'm open to internships, small projects and feedback on my work.</p>
+            <p class="mt-5 break-all text-2xl font-extrabold tracking-tight sm:text-4xl">tayl8115@mylaurier.ca</p>
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="mailto:tayl8115@mylaurier.ca" class="inline-flex min-h-12 items-center rounded-full bg-cyan px-6 text-sm font-bold uppercase tracking-wide text-cyan-ink hover:bg-cyan/85">Email me</a>
+              <button type="button" data-copy="tayl8115@mylaurier.ca" class="inline-flex min-h-12 cursor-pointer items-center rounded-full border border-rule px-6 text-sm font-bold uppercase tracking-wide hover:border-cyan-deep dark:border-edge dark:hover:border-cyan">Copy email</button>
+              <p class="copied min-h-6 w-full text-sm text-slate dark:text-fog" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="flex flex-col rounded-3xl border border-rule bg-card p-6 sm:p-8 dark:border-edge dark:bg-panel">
+            <h3 class="text-xl font-bold">See my code</h3>
+            <p class="mt-2 text-slate dark:text-fog">Every project on this page, and this site itself, lives on my GitHub.</p>
+            <a href="https://github.com/taylorzion00-art" class="group mt-auto inline-flex min-h-11 items-center gap-3 pt-6 text-[13px] font-bold uppercase tracking-wide">github.com/taylorzion00-art <span class="grid size-7 place-items-center rounded-full border border-rule group-hover:border-cyan group-hover:bg-cyan group-hover:text-cyan-ink dark:border-edge"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-rule dark:border-edge">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-4 py-8 text-sm text-slate sm:px-6 dark:text-fog">
+      <p>© 2026 Zion Taylor. UX220 Assignment 3, built with Tailwind CSS.</p>
+      <p class="flex flex-wrap gap-x-6"><a class="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-ink dark:hover:text-snow" href="accessibility.html">Accessibility check</a><a class="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-ink dark:hover:text-snow" href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>
